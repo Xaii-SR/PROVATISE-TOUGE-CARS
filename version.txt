@@ -1,0 +1,6 @@
+{
+  "version": "3.0",
+  "name": "PROVATISE TOUGE CARS",
+  "url": "https://github.com/Xaii-SR/PROVATISE-TOUGE-CARS/releases/tag/3.0",
+  "updateURL": "https://raw.githubusercontent.com/Xaii-SR/PROVATISE-TOUGE-CARS/refs/heads/main/version.txt"
+}
